@@ -34,3 +34,11 @@
   <a href="https://www.nginx.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a> &nbsp;
   <a href="https://www.cloudflare.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/cloudflare/cloudflare-icon.svg" alt="cloudflare" width="40" height="40"/></a>
 </p>
+
+---
+
+### 📦 Featured Minecraft Plugins
+- 💤 [**AlexAFK**](https://github.com/Local-Prod/AlexAFK) — AFK arena & automated interval reward plugin for Paper (1.21+ / 26.x).
+- 🔐 [**AlexAuth**](https://github.com/Local-Prod/AlexAuth) — Hybrid Premium & Cracked authentication plugin for Velocity proxies.
+- 📦 [**AlexPack**](https://github.com/Local-Prod/AlexPack) — Dual-platform (Velocity & Paper) resource pack merger, embedded HTTP host, and Geyser/Bedrock converter.
+- ⏳ [**AlexScheduler**](https://github.com/Local-Prod/AlexScheduler) — High-performance daily console command scheduler with PlaceholderAPI support.
